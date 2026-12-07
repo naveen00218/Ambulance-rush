@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ambulance Rush</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- INTRO SCREEN -->
+    <div id="introScreen">
+        <h1>🚑 AMBULANCE RUSH</h1>
+
+        <h2>Every Second Saves a Life!</h2>
+
+        <p>
+            Drive through the city.
+            Choose the fastest safe route.
+            Reach the hospital in time!
+        </p>
+
+        <div class="intro-ambulance">🚑</div>
+
+        <button id="startGameButton" onclick="startGame()">
+            ▶ PLAY GAME
+        </button>
+
+        <p class="intro-footer">
+            Emergency Rescue Mission | 2 Levels
+        </p>
+    </div>
+
+    <!-- MAIN GAME SCREEN -->
+    <div class="game-container" id="gameScreen" style="display:none;">
+
+        <h1>🚑 AMBULANCE RUSH</h1>
+
+        <p>Choose the fastest safe route to save lives!</p>
+
+        <div class="game-info">
+            <span>Level: <b id="level">1</b></span>
+            <span>Score: <b id="score">0</b></span>
+            <span>Time: <b id="timer">60</b>s</span>
+        </div>
+
+        <h2>Emergency Location: 🏥 Hospital</h2>
+
+        <div id="map">
+
+            <div class="city-map">
+
+                <div class="city-title">
+                    🏙️ CITY EMERGENCY MAP
+                </div>
+
+                <div class="city-road">
+
+                    <div class="start-point">
+                        🚑
+                        <span>START</span>
+                    </div>
+
+                    <div class="road-network">
+
+                        <div class="road-lane safe-road">
+                            <span>🛣️</span>
+                            <span>ROUTE A</span>
+                            <span>🛣️</span>
+                        </div>
+
+                        <div class="road-lane safe-road">
+                            <span>🛣️</span>
+                            <span>ROUTE B</span>
+                            <span>🛣️</span>
+                        </div>
+
+                        <div class="road-lane danger-road">
+                            <span>⚠️</span>
+                            <span>ROUTE C</span>
+                            <span>🚧</span>
+                        </div>
+
+                        <div id="ambulance" class="ambulance-marker">🚑</div>
+
+                    </div>
+
+                    <div class="hospital-point">
+                        🏥
+                        <span>HOSPITAL</span>
+                    </div>
+
+                </div>
+
+                <div class="city-buildings">
+                    <div>🏢 BUILDINGS</div>
+                    <div>🌳 PARK</div>
+                    <div>🏬 CITY CENTER</div>
+                    <div>🏠 HOUSES</div>
+                </div>
+
+            </div>
+
+            <div class="routes">
+
+                <button onclick="chooseRoute(1)">
+                    Route A<br>
+                    3 Minutes<br>
+                    Safe
+                </button>
+
+                <button onclick="chooseRoute(2)">
+                    Route B<br>
+                    5 Minutes<br>
+                    Safe
+                </button>
+
+                <button onclick="chooseRoute(3)">
+                    Route C<br>
+                    2 Minutes<br>
+                    Dangerous
+                </button>
+
+            </div>
+
+        </div>
+
+        <h3 id="message">Choose a route to begin!</h3>
+
+        <button id="nextLevel" onclick="startNextLevel()" hidden>
+            Next Level
+        </button>
+
+        <button onclick="restartGame()">Restart Game</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

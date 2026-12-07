@@ -1,0 +1,329 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #101c2c, #263f58);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-container {
+    background: #ffffff;
+    color: #222;
+    width: 100%;
+    max-width: 750px;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+h1 {
+    color: #e63946;
+    margin-bottom: 12px;
+}
+
+.game-container p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-around;
+    background: #e8f1f8;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #1d3557;
+}
+
+#map {
+    background: #dcefd7;
+    padding: 30px 15px;
+    border-radius: 15px;
+    border: 3px solid #78a66a;
+}
+
+.location {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 15px;
+}
+
+.routes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.routes button {
+    background: #1d6f42;
+    color: white;
+    border: none;
+    padding: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    line-height: 1.6;
+    transition: 0.2s;
+}
+
+.routes button:hover {
+    background: #e63946;
+    transform: scale(1.05);
+}
+
+button {
+    cursor: pointer;
+}
+
+#message {
+    margin: 20px 0;
+    color: #1d3557;
+}
+
+#nextLevel,
+.game-container > button {
+    background: #e63946;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    margin: 8px;
+    font-size: 16px;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+@media (max-width: 500px) {
+    .game-container {
+        padding: 18px;
+    }
+
+    .game-info {
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .routes button {
+        width: 100%;
+    }
+}
+/* TOP DOWN CITY MAP */
+
+.city-map {
+    background: #a9c99a;
+    padding: 15px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.city-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #173b2b;
+    margin-bottom: 15px;
+}
+
+.city-road {
+    display: grid;
+    grid-template-columns: 65px 1fr 75px;
+    align-items: center;
+    gap: 5px;
+    min-height: 240px;
+}
+
+.start-point,
+.hospital-point {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+    gap: 8px;
+}
+
+.start-point span,
+.hospital-point span {
+    font-size: 10px;
+}
+
+.road-network {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: #8ca87c;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.road-lane {
+    height: 55px;
+    background: #454c54;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 5px;
+    border: 2px dashed white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.safe-road {
+    border-color: #8de6a0;
+}
+
+.danger-road {
+    border-color: #ff6969;
+}
+
+.city-buildings {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.city-buildings div {
+    background: #e2d5b9;
+    color: #333;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+@media (max-width: 500px) {
+    .city-road {
+        grid-template-columns: 48px 1fr 58px;
+    }
+
+    .road-lane {
+        font-size: 9px;
+    }
+
+    .start-point,
+    .hospital-point {
+        font-size: 22px;
+    }
+}
+
+/* AMBULANCE MOVEMENT */
+
+.road-network {
+    position: relative;
+}
+
+.ambulance-marker {
+    position: absolute;
+    left: 5px;
+    top: 25px;
+    font-size: 28px;
+    z-index: 5;
+    transition: left 2s linear, top 0.3s ease;
+    pointer-events: none;
+}
+
+.ambulance-marker.moving {
+    filter: drop-shadow(0 0 5px yellow);
+}
+
+/* Ambulance emergency light animation */
+
+.ambulance-marker {
+    font-size: 30px;
+    animation: ambulanceLight 0.5s infinite alternate;
+    z-index: 10;
+}
+
+@keyframes ambulanceLight {
+    from {
+        filter: drop-shadow(0 0 2px red);
+        transform: scale(1);
+    }
+    to {
+        filter: drop-shadow(0 0 10px blue);
+        transform: scale(1.15);
+    }
+}
+
+/* INTRO SCREEN */
+
+#introScreen {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: linear-gradient(135deg, #101c36, #263f68);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+#introScreen h1 {
+    color: #ff5555;
+    font-size: 42px;
+}
+
+#introScreen h2 {
+    color: #ffd166;
+}
+
+#introScreen p {
+    font-size: 18px;
+    max-width: 500px;
+}
+
+.intro-ambulance {
+    font-size: 85px;
+    margin: 20px;
+    animation: introMove 2s infinite alternate;
+}
+
+@keyframes introMove {
+    from { transform: translateX(-30px); }
+    to { transform: translateX(30px); }
+}
+
+#startGameButton {
+    background: #e63946;
+    color: white;
+    padding: 16px 40px;
+    border: none;
+    border-radius: 12px;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#startGameButton:hover {
+    background: #ff5964;
+}
+
+.intro-footer {
+    margin-top: 30px;
+}
