@@ -101,3 +101,10 @@ Advanced emergency challenge with traffic and hazards.
 - Allowed the ambulance to travel towards the emergency destination.
 - Improved the animation of ambulance navigation.
 - Made the gameplay more realistic and engaging.
+## Moving Civilian Traffic
+
+- Added moving civilian vehicles to the city roads.
+- Created traffic animations to simulate road movement.
+- Improved the city environment with moving vehicles.
+- Made the gameplay more realistic and interesting.
+- Added visual traffic elements to the emergency route map.
