@@ -52,3 +52,10 @@ Advanced emergency challenge with traffic and hazards.
 3. Avoid dangerous roads.
 4. Reach the emergency destination.
 5. Earn points and complete both levels.
+## Top-Down City Map
+
+- Designed a top-down city map for the Ambulance Rush game.
+- Added roads and routes for ambulance navigation.
+- Included city buildings and surrounding areas.
+- Added a hospital as the emergency destination.
+- Improved the visual layout to make route selection easier for players.
