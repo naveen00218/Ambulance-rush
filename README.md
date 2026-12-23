@@ -171,3 +171,10 @@ Advanced emergency challenge with traffic and hazards.
 - Improved the alignment of game buttons and information.
 - Made the game interface easier to view and use.
 - Enhanced the overall appearance of the game.
+## Gameplay Instructions
+
+- Added clear instructions to help players understand the game.
+- Explained how to start and play Ambulance Rush.
+- Described the route selection process.
+- Explained the objectives of both game levels.
+- Improved the README documentation for better understanding.
