@@ -157,3 +157,10 @@ Advanced emergency challenge with traffic and hazards.
 - Reset the ambulance position to its starting point.
 - Improved the management of game levels and player progress.
 - Allowed players to restart the emergency mission easily.
+## Emergency Sound and Visual Effects
+
+- Added an emergency siren sound effect.
+- Used audio effects to create a realistic emergency atmosphere.
+- Added visual effects to highlight the ambulance.
+- Improved the player experience with sound and animation.
+- Made the emergency rescue gameplay more engaging.
