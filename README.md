@@ -108,3 +108,10 @@ Advanced emergency challenge with traffic and hazards.
 - Improved the city environment with moving vehicles.
 - Made the gameplay more realistic and interesting.
 - Added visual traffic elements to the emergency route map.
+## Traffic Collision Detection
+
+- Added collision detection between the ambulance and traffic vehicles.
+- Improved road safety challenges during gameplay.
+- Added logic to detect possible vehicle collisions.
+- Made the gameplay more challenging and interactive.
+- Improved the emergency driving experience.
