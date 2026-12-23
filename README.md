@@ -122,3 +122,10 @@ Advanced emergency challenge with traffic and hazards.
 - Improved the emergency driving environment.
 - Encouraged players to choose safer routes.
 - Increased the difficulty of the gameplay.
+## Level 1 – Tutorial Gameplay
+
+- Introduced the first level as a basic tutorial challenge.
+- Helped players understand the route selection system.
+- Provided different routes with travel times and safety conditions.
+- Allowed players to practise choosing the fastest safe route.
+- Created a simple introduction to the emergency rescue mission.
