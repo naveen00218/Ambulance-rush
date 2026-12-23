@@ -136,3 +136,10 @@ Advanced emergency challenge with traffic and hazards.
 - Included moving traffic to create additional challenges.
 - Encouraged players to make faster and safer decisions.
 - Improved the overall gameplay progression.
+## Score and Timer HUD
+
+- Added a score display to track player performance.
+- Added a countdown timer to create time-based challenges.
+- Displayed the current game level.
+- Updated the score based on successful route selection.
+- Improved the game interface to show important gameplay information.
