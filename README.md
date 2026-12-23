@@ -143,3 +143,10 @@ Advanced emergency challenge with traffic and hazards.
 - Displayed the current game level.
 - Updated the score based on successful route selection.
 - Improved the game interface to show important gameplay information.
+## Win and Lose Conditions
+
+- Added a win condition for successfully completing the emergency mission.
+- Added a lose condition for selecting a dangerous route.
+- Displayed messages based on the player's performance.
+- Added level completion feedback.
+- Made the game more interactive with clear success and failure outcomes.
