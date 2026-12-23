@@ -150,3 +150,10 @@ Advanced emergency challenge with traffic and hazards.
 - Displayed messages based on the player's performance.
 - Added level completion feedback.
 - Made the game more interactive with clear success and failure outcomes.
+## Restart and Game State Management
+
+- Added a restart option to play the game again.
+- Reset the score and timer when restarting.
+- Reset the ambulance position to its starting point.
+- Improved the management of game levels and player progress.
+- Allowed players to restart the emergency mission easily.
