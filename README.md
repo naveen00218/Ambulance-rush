@@ -73,3 +73,10 @@ Advanced emergency challenge with traffic and hazards.
 - Improved the road layout for ambulance navigation.
 - Created a realistic city road network.
 - Made route selection more interesting for players.
+## Selectable Route Paths
+
+- Added three different route options for ambulance navigation.
+- Each route provides a different travel time.
+- Included safe and dangerous route choices.
+- Allowed players to select their preferred route.
+- Made the gameplay more challenging and interactive.
