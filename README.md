@@ -129,3 +129,10 @@ Advanced emergency challenge with traffic and hazards.
 - Provided different routes with travel times and safety conditions.
 - Allowed players to practise choosing the fastest safe route.
 - Created a simple introduction to the emergency rescue mission.
+## Level 2 – Advanced Gameplay
+
+- Introduced a second level with increased difficulty.
+- Added more challenging emergency route-selection tasks.
+- Included moving traffic to create additional challenges.
+- Encouraged players to make faster and safer decisions.
+- Improved the overall gameplay progression.
