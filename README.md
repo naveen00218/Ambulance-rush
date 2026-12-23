@@ -178,3 +178,12 @@ Advanced emergency challenge with traffic and hazards.
 - Described the route selection process.
 - Explained the objectives of both game levels.
 - Improved the README documentation for better understanding.
+## Project Completion
+
+- Completed the Ambulance Rush game project.
+- Included two playable game levels.
+- Added ambulance movement and route selection.
+- Included traffic animations and emergency siren effects.
+- Added score, timer, and restart functionality.
+- Improved the overall game design and user experience.
+- Tested the main gameplay features to ensure proper functioning.
