@@ -59,3 +59,10 @@ Advanced emergency challenge with traffic and hazards.
 - Included city buildings and surrounding areas.
 - Added a hospital as the emergency destination.
 - Improved the visual layout to make route selection easier for players.
+## City Buildings and Trees
+
+- Added buildings to create a realistic city environment.
+- Included trees to improve the city map design.
+- Arranged city elements around the roads.
+- Improved the overall appearance of the game map.
+- Created a better visual experience for players.
