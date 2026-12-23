@@ -94,3 +94,10 @@ Advanced emergency challenge with traffic and hazards.
 - Positioned the ambulance on the selected road.
 - Added visual effects to make the ambulance more noticeable.
 - Improved the overall emergency rescue gaming experience.
+## Smooth Ambulance Movement
+
+- Implemented smooth ambulance movement along the selected route.
+- Used CSS transitions to create movement effects.
+- Allowed the ambulance to travel towards the emergency destination.
+- Improved the animation of ambulance navigation.
+- Made the gameplay more realistic and engaging.
