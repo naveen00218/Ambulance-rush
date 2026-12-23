@@ -115,3 +115,10 @@ Advanced emergency challenge with traffic and hazards.
 - Added logic to detect possible vehicle collisions.
 - Made the gameplay more challenging and interactive.
 - Improved the emergency driving experience.
+## Road Obstacles and Hazards
+
+- Added obstacles to create challenges during ambulance navigation.
+- Introduced road hazards to make route selection more interesting.
+- Improved the emergency driving environment.
+- Encouraged players to choose safer routes.
+- Increased the difficulty of the gameplay.
