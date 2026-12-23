@@ -66,3 +66,10 @@ Advanced emergency challenge with traffic and hazards.
 - Arranged city elements around the roads.
 - Improved the overall appearance of the game map.
 - Created a better visual experience for players.
+## Road Intersections
+
+- Added road intersections to the city map.
+- Connected different roads to create multiple travel paths.
+- Improved the road layout for ambulance navigation.
+- Created a realistic city road network.
+- Made route selection more interesting for players.
