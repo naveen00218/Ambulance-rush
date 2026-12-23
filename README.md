@@ -80,3 +80,10 @@ Advanced emergency challenge with traffic and hazards.
 - Included safe and dangerous route choices.
 - Allowed players to select their preferred route.
 - Made the gameplay more challenging and interactive.
+## Route Highlighting
+
+- Added visual highlighting for selected routes.
+- Helped players identify their chosen path.
+- Used different visual styles to distinguish route options.
+- Improved the visibility of safe and dangerous routes.
+- Made route selection easier and clearer.
