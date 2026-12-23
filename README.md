@@ -87,3 +87,10 @@ Advanced emergency challenge with traffic and hazards.
 - Used different visual styles to distinguish route options.
 - Improved the visibility of safe and dangerous routes.
 - Made route selection easier and clearer.
+## Ambulance Design
+
+- Improved the visual appearance of the ambulance.
+- Used an ambulance emoji as the player character.
+- Positioned the ambulance on the selected road.
+- Added visual effects to make the ambulance more noticeable.
+- Improved the overall emergency rescue gaming experience.
