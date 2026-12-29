@@ -20,3 +20,13 @@ the main objectives of Ambulance rush are :
 -Avoid traffic and road obstacles.
 -Complete the rescue mission within given time.
 -Successfully complete the both the levels.
+##  Game Features
+
+- Interactive ambulance movement.
+- Two challenging game levels.
+- Multiple route selection options.
+- Emergency siren sound effect.
+- Traffic and road hazards.
+- Score and countdown timer.
+- Collision detection.
+- Game restart option.
