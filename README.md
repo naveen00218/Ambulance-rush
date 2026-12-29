@@ -145,3 +145,11 @@ players can try again to improve their scores.
 - HTML Canvas supports the game graphics.
 - The game provides interactive player controls.
 - The project is organized for smooth gameplay.
+## Future Enhancements
+
+- Add more challenging game levels.
+- Introduce different ambulance models.
+- Improve road graphics and animations.
+- Add more traffic and emergency obstacles.
+- Include additional sound effects.
+- Develop more interactive gameplay features.
