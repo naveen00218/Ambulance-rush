@@ -81,3 +81,9 @@ the main objectives of Ambulance rush are :
 -internet access is required.
 -no additional software installation is needed.
 -it can be played directly in web browser.
+## project structure
+
+-index.html contains the main game structure.
+-README.md provides project information and instructions.
+-all files work together to run ambulance rush.
+-the project is organised for easy maintanance.
