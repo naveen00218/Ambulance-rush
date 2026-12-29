@@ -121,3 +121,11 @@ players can try again to improve their scores.
 -the score and timer is visible
 -players can easily understand
 -the interface makes the game interactive
+## Game Challenges
+
+- Players must make quick route decisions.
+- Different routes provide different challenges.
+- Road hazards make the mission more interesting.
+- Players must manage the available time.
+- Both levels test the player's decision-making skills.
+- Reaching the destination safely completes the challenge.
