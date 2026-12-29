@@ -114,3 +114,10 @@ players can try again to improve their scores.
 -players can activate it by siren button.
 -it adds realistic emergency atmosphere.
 -sound effects improve gaming experience.
+## user interface
+
+-it provides simple user interface.
+-buttons are displayed correctly
+-the score and timer is visible
+-players can easily understand
+-the interface makes the game interactive
