@@ -169,3 +169,12 @@ players can try again to improve their scores.
 - Learn JavaScript programming and game logic.
 - Improve problem-solving and decision-making skills.
 - Understand how GitHub is used for project development.
+## Conclusion
+
+- Ambulance Rush is an interactive emergency rescue game.
+- It helps players practise safe route selection.
+- Players must choose the fastest route to the destination.
+- The game includes different levels and challenges.
+- HTML, CSS, and JavaScript are used to develop the game.
+- This project improves programming and problem-solving skills.
+- The project demonstrates basic web-based game development.
