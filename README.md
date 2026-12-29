@@ -30,3 +30,11 @@ the main objectives of Ambulance rush are :
 - Score and countdown timer.
 - Collision detection.
 - Game restart option.
+## game controls
+
+-Click route A to select first emergency route.
+-Click route B to select second emergency route.
+-Use the siren button to activate the emergency siren.
+-Avoid obstacles while travelling to hospital.
+-Use the restart button to restart the game
+-Complete both the levels and finish.
