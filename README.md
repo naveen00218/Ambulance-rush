@@ -87,3 +87,10 @@ the main objectives of Ambulance rush are :
 -README.md provides project information and instructions.
 -all files work together to run ambulance rush.
 -the project is organised for easy maintanance.
+## safety features 
+
+-players must choose a safe route.
+-read obstacles and choose the route.
+-collision detection helps.
+-players must avoid danger routes.
+-it provides responsible route selection.
