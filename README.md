@@ -108,3 +108,9 @@ players can try again to improve their scores.
 -time management is important.
 -it provides time based challenges.
 -the remaining time is displayed on the screen.
+## emergency siren
+
+-the game includes an emergency siren.
+-players can activate it by siren button.
+-it adds realistic emergency atmosphere.
+-sound effects improve gaming experience.
