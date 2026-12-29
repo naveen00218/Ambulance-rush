@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ambulance Rush - Emergency G0980</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game">
+        <header>
+            <h1>🚑 Ambulance Rush</h1>
+            <span class="tag">EMERGENCY G0980 · 2D RESCUE GAME</span>
+        </header>
+
+        <section class="hud">
+            <div class="stat">
+                <small>LEVEL</small>
+                <strong id="level">1</strong>
+            </div>
+            <div class="stat">
+                <small>SCORE</small>
+                <strong id="score">0</strong>
+            </div>
+            <div class="stat">
+                <small>TIME</small>
+                <strong id="time">60</strong>
+            </div>
+            <div class="stat">
+                <small>STATUS</small>
+                <strong id="status">Ready</strong>
+            </div>
+        </section>
+
+        <canvas id="gameCanvas" width="900" height="500"></canvas>
+
+        <div class="controls">
+            <button id="routeA">🛣️ Route A - Short Route</button>
+            <button id="routeB">🛣️ Route B - Safe Route</button>
+            <button id="siren" class="secondary">🔊 Siren: Off</button>
+            <button id="restart" class="danger">↻ Restart</button>
+        </div>
+
+        <div class="message" id="message">
+            Choose the fastest safe route.
+            Select Route A or Route B to begin the rescue.
+        </div>
+
+        <p class="help">
+            Tip: Route A is shorter but may contain a roadblock.
+            Route B is longer and usually safer.
+            In Level 2, watch for moving traffic.
+        </p>
+    </main>
+
+    <div class="overlay" id="overlay">
+        <div class="panel">
+            <h2 id="panelTitle">🚑 Ambulance Rush</h2>
+            <p id="panelText">
+                A medical emergency needs your help!
+                Choose a safe route and reach the hospital before time runs out.
+            </p>
+            <button id="panelButton">Start Game</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
