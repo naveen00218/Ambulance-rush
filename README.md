@@ -67,3 +67,10 @@ the main objectives of Ambulance rush are :
 -CSS improves game visuals.
 -HTML provides game structures.
 -Github is used to maintain project repository.
+## game advantages 
+
+-improve decision making skills
+-devolops quick thinking and planning
+-encourages safe route selection.
+-provides interactive gaming experience.
+-improves problem solving abilities.
