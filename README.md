@@ -153,3 +153,11 @@ players can try again to improve their scores.
 - Add more traffic and emergency obstacles.
 - Include additional sound effects.
 - Develop more interactive gameplay features.
+## Project Objectives
+
+- Create an interactive emergency ambulance game.
+- Help players understand the importance of safe route selection.
+- Allow players to compare Route A and Route B.
+- Complete emergency missions within the given time.
+- Avoid obstacles and traffic hazards during gameplay.
+- Provide an enjoyable and challenging gaming experience.
