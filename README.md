@@ -161,3 +161,11 @@ players can try again to improve their scores.
 - Complete emergency missions within the given time.
 - Avoid obstacles and traffic hazards during gameplay.
 - Provide an enjoyable and challenging gaming experience.
+## Learning Outcomes
+
+- Understand basic game development concepts.
+- Learn how HTML structures a web game.
+- Understand how CSS improves game design.
+- Learn JavaScript programming and game logic.
+- Improve problem-solving and decision-making skills.
+- Understand how GitHub is used for project development.
