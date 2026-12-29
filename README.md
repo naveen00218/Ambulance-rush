@@ -94,3 +94,10 @@ the main objectives of Ambulance rush are :
 -collision detection helps.
 -players must avoid danger routes.
 -it provides responsible route selection.
+## scoring system
+
+-players earn points by completing rescue mission.
+-choosing the correct routes helps.
+-the score is displayed on game screen.
+players can try again to improve their scores.
+-avoiding obstacles is important.
