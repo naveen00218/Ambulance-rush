@@ -101,3 +101,10 @@ the main objectives of Ambulance rush are :
 -the score is displayed on game screen.
 players can try again to improve their scores.
 -avoiding obstacles is important.
+## timer system
+
+-the game includes a countdown timer.
+-players must complete the mission within given time.
+-time management is important.
+-it provides time based challenges.
+-the remaining time is displayed on the screen.
