@@ -74,3 +74,10 @@ the main objectives of Ambulance rush are :
 -encourages safe route selection.
 -provides interactive gaming experience.
 -improves problem solving abilities.
+## game requirements
+
+-a computer or laptop is required to play.
+-a modern web browser is needed.
+-internet access is required.
+-no additional software installation is needed.
+-it can be played directly in web browser.
