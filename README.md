@@ -137,3 +137,11 @@ players can try again to improve their scores.
 - The game resets the score and timer when restarted.
 - Players can replay the emergency rescue mission.
 - This feature improves the overall gaming experience.
+## Game Performance
+
+- The game is designed to run in modern web browsers.
+- JavaScript manages the gameplay operations.
+- CSS provides a responsive game layout.
+- HTML Canvas supports the game graphics.
+- The game provides interactive player controls.
+- The project is organized for smooth gameplay.
