@@ -129,3 +129,11 @@ players can try again to improve their scores.
 - Players must manage the available time.
 - Both levels test the player's decision-making skills.
 - Reaching the destination safely completes the challenge.
+## Game Restart Feature
+
+- The game provides a restart option.
+- Players can restart after completing a level.
+- The restart feature allows players to try again.
+- The game resets the score and timer when restarted.
+- Players can replay the emergency rescue mission.
+- This feature improves the overall gaming experience.
