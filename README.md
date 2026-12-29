@@ -46,3 +46,24 @@ the main objectives of Ambulance rush are :
 -HTML Canvas is used to display game graphics.
 -Visual studio code is used for development.
 -Git and Github is used for version control.
+## game levels
+
+-Level 1 introduces the basic ambulance rescue mission.
+-Players learn how to select the safest route.
+-Level 2 introduces the addiyional road hazards.
+-Players must avoid the obstacles and traffic.
+-Complete both levels and finish.
+## emergency rescue mission
+
+-The ambulance must reach the emergency destination.
+-Players should select the safe and fastest route.
+-Time management is important.
+-Avoid obstacles and reach safely.
+-Successfully complete the rescue mission.
+## project development
+
+-The game is developed using HTML,CSS,JavaScript.
+-JavaScript manages game functionality.
+-CSS improves game visuals.
+-HTML provides game structures.
+-Github is used to maintain project repository.
