@@ -38,3 +38,11 @@ the main objectives of Ambulance rush are :
 -Avoid obstacles while travelling to hospital.
 -Use the restart button to restart the game
 -Complete both the levels and finish.
+## technologies used
+
+-HTML5 is used to create the game structure.
+-CSS3 is used for styling and game layout.
+-JavaScript is used to implement game logic.
+-HTML Canvas is used to display game graphics.
+-Visual studio code is used for development.
+-Git and Github is used for version control.
