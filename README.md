@@ -12,3 +12,11 @@ The main objective is to choose the fastest and safest route to reach the emerge
 - Platform: Web Browser
 - Technology: HTML, CSS, JavaScript
 - Game Levels: 2
+## game objectives
+
+the main objectives of Ambulance rush are :
+-Reach the emergency location safely.
+-Select the fastest available route.
+-Avoid traffic and road obstacles.
+-Complete the rescue mission within given time.
+-Successfully complete the both the levels.
